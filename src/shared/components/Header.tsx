@@ -16,6 +16,9 @@ const Header = () => {
         <Link to="/about" className="text-black no-underline mx-4">
           About
         </Link>
+        <Link to="/charts" className="text-black no-underline mx-4">
+          Charts
+        </Link>
         <Link to="/contact" className="text-black no-underline mx-4">
           Contact
         </Link>
